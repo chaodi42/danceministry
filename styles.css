@@ -430,6 +430,10 @@ body {
   
   /* Header logo */
   .brand-logo {
+  height: 36px;
+  width: auto;
+  border-radius: 6px;
+  object-fit: contain;
   max-height: 36px;
   max-width: 120px;
   width: auto;
