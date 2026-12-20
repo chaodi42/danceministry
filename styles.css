@@ -108,7 +108,7 @@ body {
 
 .eyebrow {
   display: inline-block;
-  font-size: 0.78rem;
+  font-size: clamp(1rem, 2vw, 1.5rem);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--accent);
@@ -429,10 +429,18 @@ body {
 
 /* Responsive */
 @media (max-width: 820px) {
+  .nav-wrapper {
+    height: 144px; /* fits the 128px logo with padding */
+  }
+
+  .brand {
+    max-height: 144px;
+  }
+  
   .nav-links {
     display: none;
     position: absolute;
-    top: 64px;
+    top: 144px;
     left: 0;
     right: 0;
     background: #fff;
@@ -466,12 +474,18 @@ body {
   }
 
   .brand-logo {
-    height: 64px !important;
-    max-width: 220px !important;
+    height: 128px !important;
+    max-height: 128px !important;
+    max-width: 450px !important;
+    width: auto !important;
   }
 
   .hero-logo {
     height: 128px !important;
     max-width: 160px !important;
+  }
+
+  .brand span {
+    font-size: 0.9rem;
   }
 }
