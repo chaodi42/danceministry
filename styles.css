@@ -30,8 +30,8 @@ body {
 
 /* Background image applied subtly to body/hero areas */
 body {
-  background-image: linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.96)),
-    url("dance_bg1.jpeg");
+  background-image: linear-gradient(rgba(255,255,255,0.55), rgba(255,255,255,0.75)),
+    url("https://github.com/user-attachments/assets/7512edaa-aeeb-4786-b05e-25fa161cf7f1");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
