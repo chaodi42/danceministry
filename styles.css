@@ -466,12 +466,12 @@ body {
   }
 
   .brand-logo {
-    height: 32px !important;
-    max-width: 110px !important;
+    height: 64px !important;
+    max-width: 220px !important;
   }
 
   .hero-logo {
-    height: 64px !important;
+    height: 128px !important;
     max-width: 160px !important;
   }
 }
