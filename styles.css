@@ -436,7 +436,9 @@ body {
     background-position: center bottom;
     background-attachment: scroll;
   }
-  
+  body {
+    outline: 5px solid red;
+  }
   .nav-wrapper {
     height: 144px; /* fits the 128px logo with padding */
   }
