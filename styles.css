@@ -430,22 +430,36 @@ body {
   
   /* Header logo */
   .brand-logo {
-  height: 36px;
-  width: auto;
-  border-radius: 6px;
-  object-fit: contain;
-  max-height: 36px;
-  max-width: 120px;
-  width: auto;
-}
-
-  /* Hero logo (optional) */
+    height: 40px !important;
+    width: auto !important;
+    max-height: 40px !important;
+    max-width: 140px !important;
+    object-fit: contain;
+    display: block;
+  }
+  
   .hero-logo {
-  display: block;
-  height: 88px;
+    height: 88px !important;
+    width: auto !important;
+    max-height: 88px !important;
+    max-width: 220px !important;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 24px;
+  }
+  img.logo {
+  height: 40px;
   width: auto;
-  margin: 0 auto 24px;
-  border-radius: 14px;
+  max-width: 140px;
+  object-fit: contain;
+  }
+  .hero-content img {
+  max-height: 100px;
+  max-width: 240px;
+  width: auto;
+  height: auto;
+  margin: 0 auto 20px;
+  display: block;
   object-fit: contain;
   }
 }
