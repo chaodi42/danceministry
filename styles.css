@@ -391,6 +391,42 @@ body {
 }
 
 /* Responsive */
+/* Logo sizing (applies to all screens) */
+.brand-logo {
+  height: 40px !important;
+  width: auto !important;
+  max-height: 40px !important;
+  max-width: 140px !important;
+  object-fit: contain;
+  display: block;
+}
+
+.hero-logo {
+  height: 88px !important;
+  width: auto !important;
+  max-height: 88px !important;
+  max-width: 220px !important;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 24px;
+}
+
+.hero-content img {
+  max-height: 100px;
+  max-width: 240px;
+  width: auto;
+  height: auto;
+  margin: 0 auto 20px;
+  display: block;
+  object-fit: contain;
+}
+
+.brand {
+  max-height: 64px;
+  overflow: hidden;
+}
+
+/* Responsive */
 @media (max-width: 820px) {
   .nav-links {
     display: none;
@@ -427,48 +463,14 @@ body {
   .hero {
     padding: 80px 0 64px;
   }
-  
-  /* Header logo */
+
   .brand-logo {
-    height: 40px !important;
-    width: auto !important;
-    max-height: 40px !important;
-    max-width: 140px !important;
-    object-fit: contain;
-    display: block;
+    height: 32px !important;
+    max-width: 110px !important;
   }
-  
+
   .hero-logo {
-    height: 88px !important;
-    width: auto !important;
-    max-height: 88px !important;
-    max-width: 220px !important;
-    object-fit: contain;
-    display: block;
-    margin: 0 auto 24px;
+    height: 64px !important;
+    max-width: 160px !important;
   }
-  img.logo {
-  height: 40px;
-  width: auto;
-  max-width: 140px;
-  object-fit: contain;
-  }
-  
-  .hero-content img {
-  max-height: 100px;
-  max-width: 240px;
-  width: auto;
-  height: auto;
-  margin: 0 auto 20px;
-  display: block;
-  object-fit: contain;
-  }
-  
-.site-header .brand .brand-logo {
-  height: 40px !important;
-  width: auto !important;
-  max-height: 40px !important;
-  max-width: 140px !important;
-  display: block;
-  object-fit: contain;
 }
