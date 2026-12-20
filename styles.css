@@ -427,4 +427,21 @@ body {
   .hero {
     padding: 80px 0 64px;
   }
+  
+  /* Header logo */
+  .brand-logo {
+  max-height: 36px;
+  max-width: 120px;
+  width: auto;
+}
+
+  /* Hero logo (optional) */
+  .hero-logo {
+  display: block;
+  height: 88px;
+  width: auto;
+  margin: 0 auto 24px;
+  border-radius: 14px;
+  object-fit: contain;
+  }
 }
