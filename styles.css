@@ -403,10 +403,10 @@ body {
 }
 
 .hero-logo {
-  height: 88px !important;
+  height: 176px !important;
   width: auto !important;
-  max-height: 88px !important;
-  max-width: 220px !important;
+  max-height: 176px !important;
+  max-width: 440px !important;
   object-fit: contain;
   display: block;
   margin: 0 auto 24px;
@@ -488,8 +488,10 @@ body {
   }
 
   .hero-logo {
-    height: 128px !important;
-    max-width: 160px !important;
+    height: 160px !important;
+    max-height: 160px !important;
+    max-width: 320px !important;
+    width: auto !important;
   }
 
   .brand span {
