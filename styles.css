@@ -496,6 +496,10 @@ body {
   background: #e0e7ff;
 }
 
+.video-list[hidden] {
+  display: none !important;
+}
+
 /* Responsive */
 @media (max-width: 820px) {
   body {
@@ -566,4 +570,9 @@ body {
   .brand span {
     font-size: 0.9rem;
   }
+}
+
+/* Ensure hidden attribute always hides elements, even with display:grid */
+[hidden] {
+  display: none !important;
 }
