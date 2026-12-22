@@ -242,6 +242,11 @@ body {
   gap: 14px;
 }
 
+.schedule-list.two-col {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
 .schedule-item {
   display: flex;
   align-items: center;
