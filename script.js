@@ -114,3 +114,29 @@ async function loadAnnouncements() {
 }
 
 document.addEventListener("DOMContentLoaded", loadAnnouncements);
+
+// ===== Video password gates =====
+document.querySelectorAll(".video-gate").forEach((gate) => {
+  const password = gate.dataset.password;
+  const input = gate.querySelector(".gate-input");
+  const button = gate.querySelector(".gate-btn");
+  const locked = gate.querySelector(".gate-locked");
+  const list = gate.querySelector(".video-list");
+  const error = gate.querySelector(".gate-error");
+
+  function unlock() {
+    if (input.value.trim() === password) {
+      locked.hidden = true;
+      list.hidden = false;
+      error.hidden = true;
+    } else {
+      error.hidden = false;
+    }
+  }
+
+  button.addEventListener("click", unlock);
+
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") unlock();
+  });
+});
