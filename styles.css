@@ -576,3 +576,27 @@ body {
 [hidden] {
   display: none !important;
 }
+/* Photo gallery */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.photo-grid a {
+  display: block;
+}
+
+.media-photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  transition: transform 0.15s;
+}
+
+.media-photo:hover {
+  transform: scale(1.03);
+}
